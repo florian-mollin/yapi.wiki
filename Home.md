@@ -16,7 +16,12 @@ First of all, you need to instantiate your device with the following parameters:
 
 Here is an example:
 ```java
-YeelightDevice device = new YeelightDevice("192.168.1.47", 55443, YeelightEffect.SMOOTH, 500);
+String ip = "192.168.1.47";
+int port = 55443;
+YeelightEffect effectType = YeelightEffect.SMOOTH;
+int effectDuration = 500;
+// Constructor call
+YeelightDevice device = new YeelightDevice(ip, port, effectType, effectDuration);
 ```
 ## Commands
 Here is an example of some command calls:
